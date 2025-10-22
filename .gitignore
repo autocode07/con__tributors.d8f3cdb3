@@ -1,0 +1,5 @@
+.env
+__pycache__
+tributors.egg-info
+dist
+docs/_site
