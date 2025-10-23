@@ -29,11 +29,10 @@ class ParserBase:
         """initialize a new contributor parser."""
         self.filename = filename
         self._repo = repo
-        self.cache = {}
-        self.contributors = {}
-        self.thresh = 1
         self.params = params or {}
-        self.data = {}
+        self.data = None
+        self.cache = {}
+        self.thresh = self.params.get("thresh", 1)
 
     def __str__(self):
         if self.filename:
