@@ -18,7 +18,7 @@ from .base import ParserBase
 bot = logging.getLogger("   mailmap")
 
 
-class MailmapParser(ParserBase):
+class MailmapParser():
 
     name = "mailmap"
 
